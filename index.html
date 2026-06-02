@@ -1,0 +1,247 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>تهنئة خاصة لهناء برياش ✨</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(
+135deg,
+#ff9a9e,
+#fad0c4,
+#fbc2eb,
+#a18cd1
+);
+background-size:400% 400%;
+animation:bgMove 15s ease infinite;
+padding:20px;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.card{
+width:100%;
+max-width:700px;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.3);
+border-radius:35px;
+padding:35px 25px;
+text-align:center;
+color:white;
+box-shadow:0 20px 50px rgba(0,0,0,.15);
+animation:showCard 1.5s ease;
+z-index:2;
+}
+
+@keyframes showCard{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.badge{
+display:inline-block;
+padding:8px 18px;
+border-radius:50px;
+background:rgba(255,255,255,.25);
+margin-bottom:18px;
+font-size:14px;
+}
+
+.name{
+font-size:2.4rem;
+font-weight:800;
+margin-bottom:10px;
+}
+
+.rate{
+font-size:3rem;
+font-weight:800;
+color:#fff9a8;
+margin-bottom:15px;
+text-shadow:0 0 20px rgba(255,255,255,.4);
+}
+
+.line{
+width:80px;
+height:4px;
+background:white;
+margin:auto;
+border-radius:50px;
+margin-bottom:20px;
+}
+
+.text{
+font-size:1.15rem;
+line-height:2;
+font-weight:400;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 28px;
+border-radius:50px;
+background:white;
+color:#a84ddf;
+font-weight:bold;
+text-decoration:none;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.08);}
+100%{transform:scale(1);}
+}
+
+.footer{
+margin-top:25px;
+font-size:1.3rem;
+font-weight:700;
+}
+
+.floating{
+position:absolute;
+top:-100px;
+font-size:28px;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:
+translateY(120vh)
+rotate(360deg);
+}
+}
+
+@media(max-width:600px){
+
+.name{
+font-size:1.9rem;
+}
+
+.rate{
+font-size:2.4rem;
+}
+
+.text{
+font-size:1rem;
+line-height:1.9;
+}
+
+.card{
+padding:30px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="badge">
+🎓 إنجاز يستحق الاحتفال
+</div>
+
+<div style="font-size:55px">🌷</div>
+
+<h1 class="name">
+هناء برياش
+</h1>
+
+<div class="rate">
+16.90
+</div>
+
+<div class="line"></div>
+
+<div class="text">
+
+ألف مبروك يا هناء ✨
+
+هذا المعدل الجميل لم يأتِ صدفة،
+بل كان نتيجة تعب واجتهاد وإصرار.
+
+16.90 هو رقم يعكس تميزك،
+ويخبر الجميع أن النجاح يليق بك.
+
+أتمنى أن يكون هذا الإنجاز
+بداية لسلسلة طويلة من النجاحات
+والأحلام التي تتحقق بإذن الله. 💖
+
+</div>
+
+<a class="btn">
+🌟 فخور بهذا الإنجاز 🌟
+</a>
+
+<div class="footer">
+🌹 ألف ألف مبروك 🌹
+</div>
+
+</div>
+
+<script>
+
+const icons=["🌸","🌷","✨","💖","⭐"];
+
+for(let i=0;i<45;i++){
+
+let item=document.createElement("div");
+
+item.className="floating";
+
+item.innerHTML=
+icons[Math.floor(Math.random()*icons.length)];
+
+item.style.left=Math.random()*100+"vw";
+
+item.style.animationDuration=
+(6+Math.random()*8)+"s";
+
+item.style.opacity=Math.random();
+
+document.body.appendChild(item);
+
+}
+
+</script>
+
+</body>
+</html>
+```
